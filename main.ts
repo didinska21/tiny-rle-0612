@@ -1,1 +1,1 @@
-f=require('fs'),n=f.globSync('/input/*')[0],f.writeFileSync(n.replace(/in/g,'out'),`${f.readFileSync(n)}`.replace(/\d+\n|(.)\1*/g,(m,c)=>c?m.length+c:''))
+f = require('fs'), n = f.globSync('/input/*')[0], f.writeFileSync(n.replace(/in/g, 'out'), f.readFileSync(n, 'utf8').replace(/.*\n/, '').replace(/(.)\1*/g, s => s.length + s[0]))
